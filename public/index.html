@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#080d16">
+
+    <title>J.A.R.V.I.S. 2.0</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="interface">
+
+        <header>
+            <div class="logo">J.A.R.V.I.S.</div>
+            <div id="status">CONNECTING...</div>
+        </header>
+
+        <section class="core-section">
+
+            <div class="core">
+                <div class="core-inner"></div>
+            </div>
+
+            <h2 id="assistant-state">INITIALIZING</h2>
+
+            <p id="response">
+                Good day. I am ready.
+            </p>
+
+        </section>
+
+        <section class="conversation" id="conversation"></section>
+
+        <section class="controls">
+
+            <input
+                type="text"
+                id="message"
+                placeholder="Talk to JARVIS..."
+                autocomplete="off"
+            >
+
+            <button id="send">SEND</button>
+
+            <button id="voice">🎙</button>
+
+        </section>
+
+        <footer>
+            PERSONAL INTELLIGENCE SYSTEM
+        </footer>
+
+    </main>
+
+    <script src="jarvis.js"></script>
+
+</body>
+</html>
